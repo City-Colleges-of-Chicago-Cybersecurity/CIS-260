@@ -1,16 +1,17 @@
 # CIS 260 — Computer Information Systems Field Project
 
-Public course hub for **CIS 260 SBSC, Fall 2026** at Olive-Harvey College, City Colleges of Chicago.
+Spring 2027 course hub for **CIS 260** at Olive-Harvey College, City Colleges of Chicago.
 
 ## Course at a glance
 
 - Instructor: Dr. Md Ali
-- Format: Online live / synchronous
-- Meeting time: Saturdays, 10:00 AM–12:40 PM
-- Term: August 22–December 12, 2026
+- Term: Spring 2027
+- Meeting time and format: See the enrolled section in [My CCC](https://my.ccc.edu/).
 - Credits: 3
 
 The course is a capstone built around one planned, individual field project. Students propose, build, test, document, and present work that applies skills from across the CIS program.
+
+The [Spring course site](index.html) uses a 16-week planning timeline. The proposal, midterm progress review, technical report, and final presentation each count for 25%. See Brightspace for section deadlines. The [Fall 2026 archive](fall-2026.html) retains the previous section schedule.
 
 ## Site
 
